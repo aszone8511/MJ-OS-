@@ -1,0 +1,5 @@
+{
+  "enabled": true,
+  "service_id": "executor",
+  "version": "0.1.3"
+}

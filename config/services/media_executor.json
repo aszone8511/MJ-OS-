@@ -1,0 +1,13 @@
+{
+  "allow_playback": true,
+  "allow_volume_control": true,
+  "allow_external_players": false,
+  "supported_formats": [
+    "mp3",
+    "wav",
+    "mp4",
+    "m4a",
+    "flac",
+    "aac"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "service_id": "identity",
+  "name": "Identity & Permission Engine",
+  "version": "0.17.0",
+  "enabled": true,
+  "local_storage_only": true,
+  "default_permission_level": "TRUSTED",
+  "automatic_sensitive_memory": false
+}

@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "max_sessions": 100,
+  "session_timeout": 1800,
+  "max_recent_turns": 20,
+  "max_context_entries": 50,
+  "reference_resolution_threshold": 0.75,
+  "clarification_enabled": true,
+  "interruptions_enabled": true,
+  "summarization_enabled": true,
+  "multilingual_enabled": true
+}

@@ -1,0 +1,11 @@
+{
+  "id": "tts",
+  "name": "Local TTS Speech Engine",
+  "version": "0.21.0",
+  "description": "Local speech synthesis with barge-in interruption, volume, rate, and queue management",
+  "config": {
+    "engine": "pyttsx3",
+    "speech_rate": 180,
+    "volume": 1.0
+  }
+}

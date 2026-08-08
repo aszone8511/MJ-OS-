@@ -1,0 +1,7 @@
+{
+  "allow_shutdown": true,
+  "allow_restart": true,
+  "allow_volume_control": true,
+  "allow_brightness_control": true,
+  "require_confirmation": true
+}

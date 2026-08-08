@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "dynamic_registration": true,
+  "require_validation": true,
+  "require_policy_check": true,
+  "require_verification": true,
+  "allow_model_tool_selection": false,
+  "max_tools": 256,
+  "max_actions_per_tool": 128
+}

@@ -1,0 +1,16 @@
+{
+  "id": "filesystem",
+  "name": "Safe Filesystem Operations Tool",
+  "version": "0.21.0",
+  "description": "Protected local file operations with path traversal, UNC, system directory, and credential shielding",
+  "config": {
+    "protected_directories": [
+      "C:\\Windows",
+      "C:\\Program Files",
+      "C:\\Program Files (x86)",
+      "C:\\System Volume Information"
+    ],
+    "require_confirmation_for_delete": true,
+    "require_confirmation_for_overwrite": true
+  }
+}

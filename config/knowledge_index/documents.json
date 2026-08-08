@@ -1,0 +1,72 @@
+{
+  "doc_08184756": {
+    "document_id": "doc_08184756",
+    "source_path": "C:\\Users\\rosha\\AppData\\Local\\Temp\\tmp_fxvngea\\config.json",
+    "filename": "config.json",
+    "source_type": "JSON",
+    "title": "config",
+    "content_hash": "41f1be3b96cff40041d71c7f3dc92b99c0e84f6e55c3c3f9690a4439131020e1",
+    "chunk_count": 1,
+    "created_at": 1786167294.100679,
+    "updated_at": 1786167294.1006794,
+    "metadata": {
+      "file_type": "JSON",
+      "keys_count": 2
+    },
+    "indexing_status": "READY",
+    "language": "EN",
+    "file_size": 58
+  },
+  "doc_d0848fe4": {
+    "document_id": "doc_d0848fe4",
+    "source_path": "C:\\Users\\rosha\\AppData\\Local\\Temp\\tmp_fxvngea\\dbms_notes.txt",
+    "filename": "dbms_notes.txt",
+    "source_type": "TXT",
+    "title": "dbms_notes",
+    "content_hash": "b703d13eac0d84f762c88eb30b6f30d74521c33bd2dba19e3d4573183985f239",
+    "chunk_count": 1,
+    "created_at": 1786167294.105213,
+    "updated_at": 1786167294.1052136,
+    "metadata": {
+      "file_type": "TXT"
+    },
+    "indexing_status": "READY",
+    "language": "EN",
+    "file_size": 188
+  },
+  "doc_699fc2af": {
+    "document_id": "doc_699fc2af",
+    "source_path": "C:\\Users\\rosha\\AppData\\Local\\Temp\\tmp_fxvngea\\python_oop.md",
+    "filename": "python_oop.md",
+    "source_type": "MARKDOWN",
+    "title": "python_oop",
+    "content_hash": "2f4cdc0f02a0c2412dd44aa4ab3173741f0dfeca7fd33ba4b6163906fcf0a570",
+    "chunk_count": 1,
+    "created_at": 1786167294.1089063,
+    "updated_at": 1786167294.1089067,
+    "metadata": {
+      "file_type": "MARKDOWN"
+    },
+    "indexing_status": "READY",
+    "language": "EN",
+    "file_size": 113
+  },
+  "doc_bbcc8ca7": {
+    "document_id": "doc_bbcc8ca7",
+    "source_path": "C:\\Users\\rosha\\AppData\\Local\\Temp\\tmp_fxvngea\\scores.csv",
+    "filename": "scores.csv",
+    "source_type": "CSV",
+    "title": "scores",
+    "content_hash": "908f8156f6e6a8b08cea64f05cd50a700905e246f39c5096b7702b9c926f1779",
+    "chunk_count": 1,
+    "created_at": 1786167294.1130526,
+    "updated_at": 1786167294.1130533,
+    "metadata": {
+      "file_type": "CSV",
+      "row_count": 3
+    },
+    "indexing_status": "READY",
+    "language": "EN",
+    "file_size": 37
+  }
+}

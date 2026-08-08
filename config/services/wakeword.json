@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "provider": "dummy",
+  "active_wakewords": [
+    "Hey MJ",
+    "Wake up MJ",
+    "MJ",
+    "Daddy's Home"
+  ],
+  "confidence_threshold": 0.6,
+  "cooldown_ms": 2500,
+  "window_ms": 1500,
+  "duplicate_timeout_ms": 4000,
+  "reload_interval": 5,
+  "statistics_enabled": true
+}

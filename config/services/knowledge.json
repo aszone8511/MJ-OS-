@@ -1,0 +1,20 @@
+{
+  "enabled": true,
+  "knowledge_directory": "config/knowledge",
+  "index_directory": "config/knowledge_index",
+  "max_document_size_mb": 50,
+  "chunk_size": 800,
+  "chunk_overlap": 120,
+  "max_results": 8,
+  "minimum_relevance_score": 0.15,
+  "auto_index": true,
+  "watch_directory": true,
+  "supported_extensions": [
+    ".txt",
+    ".md",
+    ".json",
+    ".csv",
+    ".pdf",
+    ".docx"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "allow_browser_open": true,
+  "allowed_protocols": [
+    "http",
+    "https"
+  ],
+  "block_dangerous_urls": true
+}

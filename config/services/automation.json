@@ -1,0 +1,27 @@
+{
+  "enabled": true,
+  "simulation_mode": true,
+  "max_steps_per_macro": 50,
+  "max_mouse_actions_per_session": 200,
+  "max_keyboard_actions_per_session": 500,
+  "click_rate_limit_per_second": 5,
+  "require_policy_check": true,
+  "require_verification": true,
+  "allow_system_screenshots": true,
+  "allow_window_enumeration": true,
+  "allow_input_injection": false,
+  "macro_recording_enabled": true,
+  "state_tracking_enabled": true,
+  "safe_application_whitelist": [
+    "notepad",
+    "calculator",
+    "explorer",
+    "mspaint",
+    "wordpad"
+  ],
+  "blocked_actions": [
+    "kill_system_process",
+    "format_drive",
+    "registry_edit"
+  ]
+}

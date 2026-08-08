@@ -1,0 +1,25 @@
+{
+  "enabled": true,
+  "simulation_mode": true,
+  "capture_enabled": true,
+  "ocr_enabled": true,
+  "accessibility_enabled": true,
+  "store_images": false,
+  "max_snapshots": 10,
+  "snapshot_ttl_seconds": 300,
+  "minimum_ocr_confidence": 0.60,
+  "minimum_element_confidence": 0.65,
+  "max_image_width": 1920,
+  "max_image_height": 1080,
+  "max_analysis_time_seconds": 10,
+  "sensitive_text_patterns": [
+    "password",
+    "passwd",
+    "token",
+    "secret",
+    "credit.card",
+    "ssn",
+    "social.security"
+  ],
+  "ocr_language": "eng"
+}

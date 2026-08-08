@@ -1,0 +1,7 @@
+{
+  "service_id": "goals",
+  "name": "Personal Goals Engine",
+  "version": "0.17.0",
+  "enabled": true,
+  "max_active_goals": 20
+}

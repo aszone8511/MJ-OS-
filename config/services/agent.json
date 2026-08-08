@@ -1,0 +1,18 @@
+{
+  "service_id": "agent",
+  "name": "Unified Autonomous Agent Core Engine",
+  "version": "0.20.0",
+  "enabled": true,
+  "default_mode": "ASSIST",
+  "default_autonomy_level": 2,
+  "max_iterations": 30,
+  "max_actions": 75,
+  "max_duration_seconds": 180,
+  "max_recovery_attempts": 3,
+  "max_replans": 3,
+  "verification_required": true,
+  "planning_required": true,
+  "clarification_enabled": true,
+  "confirmation_required_for_risky_actions": true,
+  "simulation_mode": true
+}

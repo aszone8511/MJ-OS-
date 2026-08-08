@@ -1,0 +1,12 @@
+{
+  "enabled": true,
+  "simulation_mode": true,
+  "max_iterations": 25,
+  "max_actions": 50,
+  "max_duration_seconds": 120.0,
+  "max_recovery_attempts": 3,
+  "target_confidence_threshold": 0.65,
+  "high_confidence_threshold": 0.85,
+  "require_reobservation_after_action": true,
+  "auto_recover": true
+}

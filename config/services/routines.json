@@ -1,0 +1,7 @@
+{
+  "service_id": "routines",
+  "name": "Personal Routines Engine",
+  "version": "0.17.0",
+  "enabled": true,
+  "policy_check_required": true
+}

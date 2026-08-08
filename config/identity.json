@@ -1,0 +1,26 @@
+{
+  "profile": {
+    "user_id": "user_default",
+    "name": "Roshan",
+    "preferred_language": "hi",
+    "preferred_response_style": "NEUTRAL",
+    "timezone": "Asia/Kolkata",
+    "favorite_apps": [],
+    "frequently_used_workflows": [],
+    "preferred_confirmation_behavior": "HIGH_RISK_ONLY",
+    "known_routines": [],
+    "important_contacts": [],
+    "personal_goals": [],
+    "metadata": {}
+  },
+  "preferences": {
+    "theme": {
+      "key": "theme",
+      "value": "dark",
+      "category": "ui",
+      "updated_at": 1786201785.7938893,
+      "source": "user_explicit"
+    }
+  },
+  "permission_level": "TRUSTED"
+}

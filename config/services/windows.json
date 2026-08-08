@@ -1,0 +1,13 @@
+{
+  "id": "windows",
+  "name": "Real Windows Execution & Window Management Layer",
+  "version": "0.21.0",
+  "description": "Provider-independent Windows desktop automation, window controls, and input execution",
+  "config": {
+    "simulation_mode": true,
+    "allow_live_execution": false,
+    "require_policy_check": true,
+    "require_verification": true,
+    "require_confirmation_for_high_risk": true
+  }
+}

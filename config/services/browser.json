@@ -1,0 +1,10 @@
+{
+  "id": "browser",
+  "name": "Safe Browser Interaction Layer",
+  "version": "0.21.0",
+  "description": "Browser control abstraction with prompt injection defense treating page content as untrusted external data",
+  "config": {
+    "default_browser": "chrome",
+    "prompt_injection_shield_enabled": true
+  }
+}

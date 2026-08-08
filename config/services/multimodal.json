@@ -1,0 +1,8 @@
+{
+  "service_id": "multimodal",
+  "name": "Multimodal Perception & Application Intelligence Engine",
+  "version": "0.19.0",
+  "enabled": true,
+  "supported_modalities": ["TEXT", "VOICE", "IMAGE", "SCREEN", "DOCUMENT", "AUDIO", "APPLICATION", "MIXED"],
+  "untrusted_data_enforced": true
+}

@@ -1,0 +1,8 @@
+{
+  "short_term_max_entries": 50,
+  "max_context_entries": 10,
+  "max_recall_results": 20,
+  "default_memory_importance": 0.5,
+  "database_path": "config/memory.db",
+  "memory_persistence_enabled": true
+}

@@ -1,0 +1,22 @@
+{
+  "allow_app_launch": true,
+  "allow_app_close": true,
+  "whitelisted_only": true,
+  "whitelisted_apps": [
+    "chrome",
+    "spotify",
+    "vscode",
+    "vs code",
+    "terminal",
+    "cmd",
+    "powershell",
+    "notepad",
+    "calculator",
+    "discord",
+    "word",
+    "excel",
+    "browser",
+    "firefox",
+    "edge"
+  ]
+}

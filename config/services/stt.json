@@ -1,0 +1,11 @@
+{
+  "id": "stt",
+  "name": "Local STT Provider Engine",
+  "version": "0.21.0",
+  "description": "Provider-independent speech-to-text with streaming, silence detection, and mic lifecycle management",
+  "config": {
+    "engine": "local_vosk",
+    "sample_rate": 16000,
+    "language": "en-US"
+  }
+}

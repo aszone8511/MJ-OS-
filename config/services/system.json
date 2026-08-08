@@ -1,0 +1,17 @@
+{
+  "id": "system",
+  "name": "System Controls & Process Management",
+  "version": "0.21.0",
+  "description": "Safe system metrics inspection, volume/brightness/battery control, and protected process management",
+  "config": {
+    "protected_processes": [
+      "csrss.exe",
+      "lsass.exe",
+      "smss.exe",
+      "services.exe",
+      "wininit.exe",
+      "svchost.exe",
+      "explorer.exe"
+    ]
+  }
+}

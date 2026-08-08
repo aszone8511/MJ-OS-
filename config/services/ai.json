@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "default_backend": "AUTO",
+  "models_directory": "config/models",
+  "default_model": null,
+  "max_loaded_models": 1,
+  "max_context_tokens": 8192,
+  "default_temperature": 0.7,
+  "default_top_p": 0.9,
+  "default_top_k": 40,
+  "default_max_tokens": 512,
+  "inference_timeout": 60,
+  "queue_enabled": true,
+  "max_queue_size": 10,
+  "streaming_enabled": true,
+  "gpu_enabled": true,
+  "cpu_threads": 4,
+  "memory_limit_mb": 8192,
+  "allow_remote_models": false,
+  "simulation_mode": true
+}

@@ -1,0 +1,5 @@
+{
+  "enabled": true,
+  "service_id": "session",
+  "version": "0.0.9"
+}

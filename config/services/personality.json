@@ -1,0 +1,9 @@
+{
+  "service_id": "personality",
+  "name": "Personality & Conversation Style Engine",
+  "version": "0.17.0",
+  "enabled": true,
+  "default_tone": "NEUTRAL",
+  "emojis_enabled": true,
+  "safety_override_allowed": false
+}

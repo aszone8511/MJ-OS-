@@ -1,0 +1,10 @@
+{
+  "service_id": "tasks",
+  "name": "Background Task Manager",
+  "version": "0.17.0",
+  "enabled": true,
+  "background_tasks_enabled": true,
+  "max_background_tasks": 10,
+  "max_task_runtime": 120.0,
+  "max_task_retries": 3
+}

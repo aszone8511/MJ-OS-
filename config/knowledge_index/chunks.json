@@ -1,0 +1,46 @@
+{
+  "chunk_doc_08184756_0": {
+    "document_id": "doc_08184756",
+    "chunk_id": "chunk_doc_08184756_0",
+    "text": "{\n  \"topic\": \"Artificial Intelligence\",\n  \"framework\": \"MJ OS\"\n}",
+    "start_offset": 0,
+    "end_offset": 64,
+    "metadata": {
+      "filename": "config.json",
+      "source": "C:\\Users\\rosha\\AppData\\Local\\Temp\\tmp_fxvngea\\config.json"
+    }
+  },
+  "chunk_doc_d0848fe4_0": {
+    "document_id": "doc_d0848fe4",
+    "chunk_id": "chunk_doc_d0848fe4_0",
+    "text": "DBMS Normalization is the process of organizing data in a database to avoid redundancy.\nFirst Normal Form 1NF requires atomic values.\nSecond Normal Form 2NF removes partial dependencies.",
+    "start_offset": 0,
+    "end_offset": 186,
+    "metadata": {
+      "filename": "dbms_notes.txt",
+      "source": "C:\\Users\\rosha\\AppData\\Local\\Temp\\tmp_fxvngea\\dbms_notes.txt"
+    }
+  },
+  "chunk_doc_699fc2af_0": {
+    "document_id": "doc_699fc2af",
+    "chunk_id": "chunk_doc_699fc2af_0",
+    "text": "# Python Object Oriented Programming\nClasses encapsulate attributes and methods.\nInheritance allows code reuse.",
+    "start_offset": 0,
+    "end_offset": 111,
+    "metadata": {
+      "filename": "python_oop.md",
+      "source": "C:\\Users\\rosha\\AppData\\Local\\Temp\\tmp_fxvngea\\python_oop.md"
+    }
+  },
+  "chunk_doc_bbcc8ca7_0": {
+    "document_id": "doc_bbcc8ca7",
+    "chunk_id": "chunk_doc_bbcc8ca7_0",
+    "text": "Subject | Score\nDatabase | 95\nPython | 98",
+    "start_offset": 0,
+    "end_offset": 41,
+    "metadata": {
+      "filename": "scores.csv",
+      "source": "C:\\Users\\rosha\\AppData\\Local\\Temp\\tmp_fxvngea\\scores.csv"
+    }
+  }
+}

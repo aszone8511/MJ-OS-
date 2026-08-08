@@ -1,0 +1,14 @@
+{
+  "enabled": true,
+  "default_language": "EN",
+  "supported_languages": [
+    "EN",
+    "HI",
+    "HINGLISH"
+  ],
+  "minimum_language_confidence": 0.6,
+  "minimum_intent_confidence": 0.65,
+  "allow_code_switching": true,
+  "preserve_original_text": true,
+  "clarification_threshold": 0.5
+}

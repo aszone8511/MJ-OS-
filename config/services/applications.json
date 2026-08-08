@@ -1,0 +1,58 @@
+{
+  "id": "applications",
+  "name": "Allowlisted Application Registry",
+  "version": "0.21.0",
+  "description": "Allowlisted application controller preventing arbitrary executable path execution",
+  "applications": {
+    "chrome": {
+      "display_name": "Google Chrome",
+      "executable": "chrome.exe",
+      "allowed": true
+    },
+    "edge": {
+      "display_name": "Microsoft Edge",
+      "executable": "msedge.exe",
+      "allowed": true
+    },
+    "firefox": {
+      "display_name": "Mozilla Firefox",
+      "executable": "firefox.exe",
+      "allowed": true
+    },
+    "code": {
+      "display_name": "Visual Studio Code",
+      "executable": "code.exe",
+      "allowed": true
+    },
+    "notepad": {
+      "display_name": "Notepad",
+      "executable": "notepad.exe",
+      "allowed": true
+    },
+    "explorer": {
+      "display_name": "File Explorer",
+      "executable": "explorer.exe",
+      "allowed": true
+    },
+    "calc": {
+      "display_name": "Calculator",
+      "executable": "calc.exe",
+      "allowed": true
+    },
+    "cmd": {
+      "display_name": "Command Prompt",
+      "executable": "cmd.exe",
+      "allowed": true
+    },
+    "powershell": {
+      "display_name": "PowerShell",
+      "executable": "powershell.exe",
+      "allowed": true
+    },
+    "spotify": {
+      "display_name": "Spotify",
+      "executable": "spotify.exe",
+      "allowed": true
+    }
+  }
+}

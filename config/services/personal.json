@@ -1,0 +1,8 @@
+{
+  "service_id": "personal",
+  "name": "Personal Intelligence Unified Manager",
+  "version": "0.17.0",
+  "enabled": true,
+  "proactive_suggestions": true,
+  "proactive_execution": false
+}
